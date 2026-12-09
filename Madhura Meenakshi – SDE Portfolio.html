@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Madhura Meenakshi — Software Developer</title>
+<meta name="claude:search" content="Portfolio of Madhura Meenakshi, a Java and Spring Boot backend developer and final-year CSE student seeking software engineer roles. Shows skills, four projects with live demos and code, education, certifications and coding profiles. Simple single-page layout, light and dark themes.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+:root{--bg:#fffafb;--card:#ffffff;--ink:#1d1a22;--muted:#6a6473;--accent:#d6336c;--accent2:#2b3a55;--line:#eadfe4;--tag:#fde8ef;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14121a;--card:#1d1a25;--ink:#f3eef5;--muted:#a59fb0;--accent:#ff7aa8;--accent2:#9db4e0;--line:#2e2a38;--tag:#33202b;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14121a;--card:#1d1a25;--ink:#f3eef5;--muted:#a59fb0;--accent:#ff7aa8;--accent2:#9db4e0;--line:#2e2a38;--tag:#33202b;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;flex-wrap:wrap;gap:8px}
+nav b{font-family:"Playfair Display",Georgia,serif;font-size:1.2rem}
+nav a{color:var(--muted);text-decoration:none;margin-left:16px;font-size:.92rem}
+nav a:hover{color:var(--accent)}
+.hero{padding:50px 0 30px}
+.pill{display:inline-block;background:var(--tag);color:var(--accent);padding:5px 14px;border-radius:99px;font-size:.82rem;font-weight:600}
+h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.12;margin:18px 0 14px}
+h1 span{color:var(--accent)}
+.lead{color:var(--muted);font-size:1.08rem;max-width:640px}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.btn{padding:12px 22px;border-radius:12px;text-decoration:none;font-weight:600;font-size:.95rem;border:1.5px solid var(--accent)}
+.btn.p{background:var(--accent);color:#fff}
+.btn.s{color:var(--accent)}
+section{padding:40px 0}
+h2{font-family:"Playfair Display",Georgia,serif;font-size:1.8rem;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{margin:0 0 8px;font-size:1.08rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:7px;margin:14px 0}
+.tags span,.chips span{background:var(--tag);color:var(--accent2);font-size:.8rem;padding:3px 10px;border-radius:8px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.chips span{background:var(--tag);font-size:.86rem;padding:5px 12px}
+.links a{color:var(--accent);font-weight:600;text-decoration:none;margin-right:16px;font-size:.92rem}
+.cta{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:40px 20px}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:30px 0}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:wght@600&display=swap">
+</head>
+<body>
+<div class="wrap">
+<nav><b>Madhura Meenakshi</b><div><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
+
+<header class="hero">
+<span class="pill">Open to SDE roles</span>
+<h1>Backend developer who builds <span>secure, scalable</span> systems.</h1>
+<p class="lead">I’m a final-year CSE student at VIT Bhopal. I build Java and Spring Boot applications with clean REST APIs, secure authentication and well-designed databases, and I practise DSA and system design every day.</p>
+<div class="btns"><a class="btn p" href="#projects">View projects</a><a class="btn s" href="#contact">Get in touch</a></div>
+</header>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="grid">
+<div class="card"><h3>Core</h3><div class="chips"><span>Java</span><span>OOPs</span><span>DSA</span><span>System design</span></div></div>
+<div class="card"><h3>Backend</h3><div class="chips"><span>Spring Boot</span><span>Spring Security</span><span>JPA</span><span>REST APIs</span><span>JWT</span><span>Microservices</span></div></div>
+<div class="card"><h3>Databases</h3><div class="chips"><span>PostgreSQL</span><span>MySQL</span></div></div>
+<div class="card"><h3>Tools</h3><div class="chips"><span>Git</span><span>Postman</span><span>AWS (basics)</span></div></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>Projects</h2>
+<div class="grid">
+<div class="card"><h3>MynoAno — social discovery app</h3><p>Opt-in, privacy-first app to meet people nearby: approximate location (never exact distance), friend requests, chat, a private inner-circle layer, events, blocking and reporting, and verified profiles.</p>
+<div class="tags"><span>Spring Boot</span><span>Spring Security</span><span>REST APIs</span><span>System design</span></div>
+<div class="links"><a href="https://mynoano.onrender.com/" target="_blank" rel="noopener">Live demo</a><a href="https://github.com/madhurameenakshi0195/MynoAno" target="_blank" rel="noopener">Code</a></div></div>
+
+<div class="card"><h3>Uber-style ride-hailing platform</h3><p>Backend for a ride-hailing service with secure JWT login and a separate fare-prediction service.</p>
+<div class="tags"><span>Spring Boot</span><span>PostgreSQL</span><span>JPA</span><span>JWT</span><span>FastAPI</span></div>
+<div class="links"><a href="https://github.com/madhurameenakshi0195/UberProject_2" target="_blank" rel="noopener">Code</a></div></div>
+
+<div class="card"><h3>Madhura Sarees — boutique website</h3><p>Website for a saree, jewellery and embroidery business with category browsing for customers and an admin-only panel to add, edit and delete products.</p>
+<div class="tags"><span>Spring Boot</span><span>PostgreSQL (Neon)</span><span>Render</span><span>Vercel</span></div>
+<div class="links"><a href="https://madhurasarees.vercel.app/" target="_blank" rel="noopener">Live site</a><a href="https://github.com/madhurameenakshi0195/Botique" target="_blank" rel="noopener">Code</a></div></div>
+
+<div class="card"><h3>PrecisionBond — bond pricing engine</h3><p>A backend engine that prices bonds with careful calculation logic, built to show clean structure and correctness.</p>
+<div class="tags"><span>Java</span><span>OOP</span><span>Backend logic</span></div>
+<div class="links"><a href="https://github.com/madhurameenakshi0195/Bond-Engine" target="_blank" rel="noopener">Code</a></div></div>
+</div>
+</section>
+
+<section id="education">
+<h2>Education &amp; certifications</h2>
+<div class="grid">
+<div class="card"><h3>VIT Bhopal University</h3><p>B.Tech in Computer Science &amp; Engineering (E-commerce Technology), 2023 – 2027.</p></div>
+<div class="card"><h3>Certifications</h3><p>AI/ML Internship Program<br>Advanced Software Engineering &amp; Development</p></div>
+<div class="card"><h3>MpOnline Internship Program</h3><p>20 May – 31 Jul 2026. Training in ASP.NET Core MVC, SQL, testing, Git, Python and AI/ML.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="cta">
+<h2>Let’s connect</h2>
+<div class="btns" style="justify-content:center">
+<a class="btn p" href="https://www.linkedin.com/in/madhura-meenakshi-chettukunta-64a821235" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn s" href="https://github.com/madhurameenakshi0195" target="_blank" rel="noopener">GitHub</a>
+<a class="btn s" href="https://leetcode.com/madhura_meenakshi" target="_blank" rel="noopener">LeetCode</a>
+</div>
+</div>
+</section>
+
+<footer>© Madhura Meenakshi</footer>
+</div>
+</body>
+</html>
